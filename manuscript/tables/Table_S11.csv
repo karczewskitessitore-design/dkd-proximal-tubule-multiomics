@@ -1,0 +1,13 @@
+﻿Core label,Outcome,Block,Donors,Median,Mean,P,BH q
+Marker panel,SenMayo–stromal ρ,4 × 8,52,0.4784,0.4544,5.00e−4,0.001
+Marker panel,LPCAT3 Δ,4 × 8,52,0.0155,0.0181,0.021,0.0252
+Marker panel,Lipid module Δ,4 × 8,52,0.0036,0.0038,0.1215,0.1215
+Marker panel,SenMayo–stromal ρ,8 × 16,52,0.4664,0.4672,5.00e−4,0.001
+Marker panel,LPCAT3 Δ,8 × 16,52,0.0296,0.0310,5.00e−4,0.001
+Marker panel,Lipid module Δ,8 × 16,52,0.0072,0.0061,0.017,0.0252
+Transfer,SenMayo–stromal ρ,4 × 8,2,0.4856,0.4856,5.00e−4,0.0015
+Transfer,LPCAT3 Δ,4 × 8,2,0.0076,0.0076,0.7355,0.8025
+Transfer,Lipid module Δ,4 × 8,2,0.0048,0.0048,0.412,0.8025
+Transfer,SenMayo–stromal ρ,8 × 16,2,0.4646,0.4646,5.00e−4,0.0015
+Transfer,LPCAT3 Δ,8 × 16,2,0.0052,0.0052,0.8025,0.8025
+Transfer,Lipid module Δ,8 × 16,2,0.0031,0.0031,0.591,0.8025

@@ -1,0 +1,12 @@
+﻿Compound,Role,Best LINCS q,ALOX5,PTGS2,LPCAT3,PPARG
+Regadenoson,Candidate,1.94e−12,−7.46,−8.47,−9.02,−7.99
+Dasatinib,Candidate,3.50e−9,−7.58,−7.27,−9.72,−9.44
+Iobenguane,Candidate,1.79e−8,−5.32,−6.49,−6.08,−5.98
+Clocortolone pivalate,Candidate,1.79e−8,−8.90,0.20,−10.59,−8.77
+Ibrutinib,Candidate,1.81e−8,−7.93,−5.80,−10.60,−9.67
+Carbadox,Candidate,9.84e−8,−6.53,−7.91,−8.26,−6.92
+Lapatinib,Candidate,9.84e−8,−9.07,−8.09,−10.51,−10.52
+Canertinib,Candidate,9.84e−8,−7.70,−8.12,−9.81,−9.35
+Zileuton,Reference,—,−6.16,−7.21,−7.19,−7.09
+Celecoxib,Reference,—,−7.16,−9.00,−9.06,−8.89
+Pioglitazone,Reference,—,−7.59,−8.53,−8.76,−8.62

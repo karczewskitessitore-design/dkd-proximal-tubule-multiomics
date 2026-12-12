@@ -1,0 +1,2 @@
+"input","writer_version","seurat_object_version","n","finite","min","max","matches_umap_rank","umap_rank_rho","max_abs_difference_in_table"
+"dkd_pt_trajectory.rds","4.3.1","5.0.2",6724,6724,0,19.3852417169739,FALSE,0.525350784256373,4.44089209850063e-16

@@ -1,0 +1,7 @@
+﻿Sample set,Score,Above zero,Median Δ,Exact P,BH q
+Full,SenMayo,11/11,0.02141,9.77e−4,0.0029
+Full,Lipid peroxidation,9/11,0.00617,0.0322,0.0483
+Full,Fibrosis,5/11,−0.00015,0.9658,0.9658
+Nonshared,SenMayo,5/5,0.00911,0.0625,0.1875
+Nonshared,Lipid peroxidation,4/5,0.00598,0.4375,0.6562
+Nonshared,Fibrosis,2/5,−0.00148,0.8125,0.8125

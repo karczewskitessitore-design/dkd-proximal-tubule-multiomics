@@ -1,0 +1,18 @@
+﻿Pathway or module,Mean Δ,Median Δ,Positive / 6,Exact P,BH q
+Citrate cycle (TCA),−0.0397,−0.0338,0,0.0312,0.0531
+Oxidative phosphorylation,−0.0048,−0.0045,0,0.0312,0.0531
+Fatty acid biosynthesis,−0.0173,−0.0139,0,0.0312,0.0531
+Fatty acid elongation,−0.0012,−0.0013,2,0.4375,0.4375
+Fatty acid degradation,−0.0303,−0.0278,0,0.0312,0.0531
+Glycerolipid metabolism,−0.0075,−0.0064,0,0.0312,0.0531
+Glycerophospholipid metabolism,0.0010,0.0011,4,0.3125,0.3542
+Ether lipid metabolism,−0.0008,−0.0008,2,0.4375,0.4375
+Sphingolipid metabolism,0.0101,0.0075,6,0.0312,0.0531
+Arachidonic acid metabolism,−0.0237,−0.0239,0,0.0312,0.0531
+Biosynthesis of unsaturated fatty acids,−0.0048,−0.0058,1,0.0625,0.0885
+"Glycosphingolipid biosynthesis, lacto and neolacto series",−0.0058,−0.0066,1,0.0625,0.0885
+"Glycosphingolipid biosynthesis, globo and isoglobo series",−0.0037,−0.0041,1,0.0938,0.1226
+"Glycosphingolipid biosynthesis, ganglio series",−0.0075,−0.0074,0,0.0312,0.0531
+SenMayo,0.0387,0.0380,6,0.0312,0.0531
+Lipid-peroxidation score,0.0402,0.0319,6,0.0312,0.0531
+Mitochondrial homeostasis score,−0.0995,−0.1134,1,0.1562,0.1897

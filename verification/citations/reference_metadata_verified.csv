@@ -1,0 +1,32 @@
+﻿no,DOI,registered_title,journal,volume,issue,pages_or_article,link
+1,10.1038/nm.3762,Defective fatty acid oxidation in renal tubular epithelial cells has a key role in kidney fibrosis development,Nature Medicine,21,1,37-46,https://doi.org/10.1038/nm.3762
+2,10.1073/pnas.1908706116,The single-cell transcriptomic landscape of early human diabetic nephropathy,Proceedings of the National Academy of Sciences,116,39,19619-19625,https://doi.org/10.1073/pnas.1908706116
+3,10.1038/s41586-023-05769-3,An atlas of healthy and injured cell states and niches in the human kidney,Nature,619,7970,585-594,https://doi.org/10.1038/s41586-023-05769-3
+4,10.1038/s41467-022-32552-1,A new gene set identifies senescent cells and predicts senescence-associated pathways across tissues,Nature Communications,13,1,4827,https://doi.org/10.1038/s41467-022-32552-1
+5,10.2337/db17-0755,Dissection of Glomerular Transcriptional Profile in Patients With Diabetic Nephropathy: SRGAP2a Protects Podocyte Structure and Function,Diabetes,67,4,717-730,https://doi.org/10.2337/db17-0755
+6,10.2337/db10-1181,Transcriptome Analysis of Human Diabetic Kidney Disease,Diabetes,60,9,2354-2369,https://doi.org/10.2337/db10-1181
+7,10.1136/annrheumdis-2017-212935,Metabolic pathways and immunometabolism in rare kidney diseases,Annals of the Rheumatic Diseases,77,8,1226-1233,https://doi.org/10.1136/annrheumdis-2017-212935
+8,10.1038/s41467-022-32972-z,Multimodal single cell sequencing implicates chromatin accessibility and genetic background in diabetic kidney disease progression,Nature Communications,13,1,5253,https://doi.org/10.1038/s41467-022-32972-z
+9,10.1038/s41587-023-01767-y,"Dictionary learning for integrative, multimodal and scalable single-cell analysis",Nature Biotechnology,42,2,293-304,https://doi.org/10.1038/s41587-023-01767-y
+10,10.1038/s41592-019-0619-0,"Fast, sensitive and accurate integration of single-cell data with Harmony",Nature Methods,16,12,1289-1296,https://doi.org/10.1038/s41592-019-0619-0
+11,10.1158/2159-8290.CD-21-0316,Spatiotemporal Immune Landscape of Colorectal Cancer Liver Metastasis at Single-Cell Level,Cancer Discovery,12,1,134-153,https://doi.org/10.1158/2159-8290.CD-21-0316
+12,10.1186/s12864-018-4772-0,Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics,BMC Genomics,19,1,477,https://doi.org/10.1186/s12864-018-4772-0
+13,10.1093/nar/gkaf569,MEBOCOST maps metabolite-mediated intercellular communications using single-cell RNA-seq,Nucleic Acids Research,53,12,gkaf569,https://doi.org/10.1093/nar/gkaf569
+14,10.1093/nar/gkab1062,HMDB 5.0: the Human Metabolome Database for 2022,Nucleic Acids Research,50,D1,D622-D631,https://doi.org/10.1093/nar/gkab1062
+15,10.1186/1471-2105-9-559,WGCNA: an R package for weighted correlation network analysis,BMC Bioinformatics,9,1,559,https://doi.org/10.1186/1471-2105-9-559
+16,10.18637/jss.v033.i01,Regularization Paths for Generalized Linear Models via Coordinate Descent,Journal of Statistical Software,33,1,,https://doi.org/10.18637/jss.v033.i01
+17,10.1023/A:1010933404324,Random Forests,Machine Learning,45,1,5-32,https://doi.org/10.1023/A:1010933404324
+18,10.1186/1471-2105-12-77,pROC: an open-source package for R and S+ to analyze and compare ROC curves,BMC Bioinformatics,12,1,77,https://doi.org/10.1186/1471-2105-12-77
+19,10.1093/nar/gkad841,Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities,Nucleic Acids Research,51,20,10934-10949,https://doi.org/10.1093/nar/gkad841
+20,10.1093/bioadv/vbac016,decoupleR: ensemble of computational methods to infer biological activities from omics data,Bioinformatics Advances,2,1,vbac016,https://doi.org/10.1093/bioadv/vbac016
+21,10.1016/j.cell.2017.10.049,"A Next Generation Connectivity Map: L1000 Platform and the First 1,000,000 Profiles",Cell,171,6,1437-1452.e17,https://doi.org/10.1016/j.cell.2017.10.049
+22,10.1093/nar/gkw377,Enrichr: a comprehensive gene set enrichment analysis web server 2016 update,Nucleic Acids Research,44,W1,W90-W97,https://doi.org/10.1093/nar/gkw377
+23,10.1021/acs.jcim.1c00203,"AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",Journal of Chemical Information and Modeling,61,8,3891-3898,https://doi.org/10.1021/acs.jcim.1c00203
+24,10.1038/s41589-020-0544-7,Structural and mechanistic insights into 5-lipoxygenase inhibition by natural products,Nature Chemical Biology,16,7,783-790,https://doi.org/10.1038/s41589-020-0544-7
+25,10.1074/jbc.M116.725713,Substrate-selective Inhibition of Cyclooxygeanse-2 by Fenamic Acid Derivatives Is Dependent on Peroxide Tone,Journal of Biological Chemistry,291,29,15069-15081,https://doi.org/10.1074/jbc.M116.725713
+26,10.1038/s41467-021-27244-1,The structural basis for the phospholipid remodeling by lysophosphatidylcholine acyltransferase 3,Nature Communications,12,1,6869,https://doi.org/10.1038/s41467-021-27244-1
+27,10.1038/25931,Ligand binding and co-activator assembly of the peroxisome proliferator-activated receptor-γ,Nature,395,6698,137-143,https://doi.org/10.1038/25931
+28,10.1038/s41467-021-22368-w,Single cell transcriptional and chromatin accessibility profiling redefine cellular heterogeneity in the adult human kidney,Nature Communications,12,1,2190,https://doi.org/10.1038/s41467-021-22368-w
+29,10.4103/0366-6999.246063,Identification of Transcription Regulatory Relationships in Diabetic Nephropathy,Chinese Medical Journal,131,23,2886-2890,https://doi.org/10.4103/0366-6999.246063
+30,10.3389/fmed.2024.1434535,Single-cell transcriptome analysis reveals status changes of immune cells in chronic kidney disease,Frontiers in Medicine,11,,1434535,https://doi.org/10.3389/fmed.2024.1434535
+31,10.1172/jci.insight.186070,Leveraging complementary multi-omics data integration methods for mechanistic insights in kidney diseases,JCI Insight,10,5,e186070,https://doi.org/10.1172/jci.insight.186070

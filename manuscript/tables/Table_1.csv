@@ -1,0 +1,9 @@
+﻿Data source,Specimen or assay,Groups and observations,Use
+GSE131882,Kidney snRNA-seq,"3 control and 3 DKD donors, 24,238 nuclei","PT states, scores, trajectories and communication"
+KPMP Visium,Spatial sections,"52 DKD participants, 53 sections, 44,143 spots",Neighborhoods and within-section correlations
+GSE96804,Glomerular microarray,20 controls and 41 DKD samples,Candidate selection and direction of effect
+GSE30528,Glomerular microarray,13 controls and 9 DKD samples,Direction-locked single-gene discrimination
+GSE30529,Tubulointerstitial microarray,12 controls and 10 DKD samples,Direction-locked single-gene discrimination
+GSE104954 and Nephroseq,Tubulointerstitial expression and clinical data,"Ju eGFR, 184 matched (17 DN). Schmid proteinuria, 14 matched (10 DN)",Cross-sectional clinical association
+GSE195460,Cortical snRNA-seq,"6 controls and 5 DN samples, 65,956 nuclei","PT fraction, regulons and perturbation signature"
+GSE195460,Cortical snATAC-seq,"6 controls and 7 DN samples, 101,070 nuclei",Whole-kidney and PT-enriched accessibility

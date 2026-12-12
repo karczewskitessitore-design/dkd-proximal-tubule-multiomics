@@ -1,0 +1,13 @@
+label_source,endpoint,block_array_rows,participants,sections,positive_participants,median_donor_effect,mean_donor_effect,two_sided_randomization_p,BH_q_within_label_source
+marker_proxy,SenMayo_vs_stromal,4,52,53,50,0.478424633215973,0.4543683665092357,0.0005,0.001
+marker_proxy,LPCAT3_ring_minus_background,4,52,53,35,0.015466040380651969,0.01807787582908305,0.021,0.0252
+marker_proxy,lipid_module_ring_minus_background,4,52,53,31,0.0036313908760041563,0.003820925418548823,0.1215,0.1215
+marker_proxy,SenMayo_vs_stromal,8,52,53,51,0.4663622584312239,0.46717947353262657,0.0005,0.001
+marker_proxy,LPCAT3_ring_minus_background,8,52,53,36,0.02963007221387058,0.031035834614178796,0.0005,0.001
+marker_proxy,lipid_module_ring_minus_background,8,52,53,31,0.007152999252536736,0.006098620962210713,0.017,0.0252
+cached_transfer,SenMayo_vs_stromal,4,2,2,2,0.48555831955622764,0.48555831955622764,0.0005,0.0015
+cached_transfer,LPCAT3_ring_minus_background,4,2,2,2,0.007615753144456608,0.007615753144456608,0.7355,0.8025
+cached_transfer,lipid_module_ring_minus_background,4,2,2,1,0.00478373279569489,0.00478373279569489,0.412,0.8025
+cached_transfer,SenMayo_vs_stromal,8,2,2,2,0.4645957924105732,0.4645957924105732,0.0005,0.0015
+cached_transfer,LPCAT3_ring_minus_background,8,2,2,1,0.005224316488718975,0.005224316488718975,0.8025,0.8025
+cached_transfer,lipid_module_ring_minus_background,8,2,2,1,0.0031123951625444454,0.0031123951625444454,0.591,0.8025

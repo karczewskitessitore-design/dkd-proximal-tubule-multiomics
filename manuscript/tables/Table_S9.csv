@@ -1,0 +1,3 @@
+﻿Cohort,DKD / control,Historical AUC (95% CI),Training-locked AUC (95% CI)
+GSE30528,9 / 13,0.479 (0.200–0.757),0.487 (0.222–0.752)
+GSE30529,10 / 12,0.658 (0.401–0.915),0.750 (0.542–0.925)

@@ -1,0 +1,24 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] C
+system code page: 65001
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] glmnet_5.2   Matrix_1.7-6
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2   tools_4.6.2      survival_3.8-12  Rcpp_1.1.2      
+ [5] splines_4.6.2    codetools_0.2-20 grid_4.6.2       iterators_1.0.14
+ [9] foreach_1.5.2    shape_1.4.6.1    lattice_0.23-1  

@@ -1,0 +1,2 @@
+"candidate_pool_n","classifier_inputs_n","inputs_in_WGCNA_top5000","top_per_rank","two_way_overlap","lambda_min","lambda_1se","intercept","lasso_nonzero","strict_intersection","matches_archived","rerun_R","rerun_glmnet","fold_seed"
+43,43,24,18,13,0.0143046444636164,0.0633784647036073,36.4486837087557,9,"PTGS2|FN1|LRRC8B|CPT1A|PRKCZ|LPCAT3|SLCO2A1|PPARGC1A",TRUE,"4.6.2","5.2",12345

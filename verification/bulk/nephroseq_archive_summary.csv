@@ -1,0 +1,2 @@
+"indexed_reports","unique_genes","unique_studies","total_sample_measurements","report_counts_match","recomputed_correlations","max_abs_r_delta","max_abs_p_delta","ju_gfr_reports","ju_log2_gfr_matched","ju_max_abs_backtransform_error","schmid_max_abs_backtransform_error","schmid_cached_records","schmid_original_reports","shared_ju","shared_ju_DN"
+325,12,4,9427,325,325,7.4842737993186e-07,1.28530718657149e-06,11,186,4.72909786708442e-06,1.42102290823232e-07,15,0,184,17

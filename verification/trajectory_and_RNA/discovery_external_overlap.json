@@ -1,0 +1,240 @@
+{
+  "inputs": [
+    "data/for_mebocost/barcodes.tsv",
+    "data/multiomics/GSE195460/*_filtered_feature_bc_matrix.h5",
+    "results/regulon_drug/gse195460_snrna_sample_qc.csv",
+    "audit_20261209/sources/GSE195460.soft.metadata.txt"
+  ],
+  "barcode_normalization": "For discovery QC barcodes, split each line at the last underscore to separate the full sample prefix and nucleotide barcode, then keep the portion before the first hyphen. For each GSE195460 RNA file, decode ASCII from HDF5 dataset matrix/barcodes and remove the hyphen-delimited GEM suffix. Deduplicate within each library. Compare barcode sets for all 6 × 11 pairs, dividing each intersection size by the number of retained discovery barcodes for that donor.",
+  "discovery_nuclei_total": 24238,
+  "shared_libraries": [
+    {
+      "gse195460_id": "Control1",
+      "gse131882_id": "GSM3823939_control.s1",
+      "overlap": 3591,
+      "retained_discovery_barcodes": 3592,
+      "proportion_discovery_matched": 0.9997216035634744,
+      "next_highest_overlap": 53
+    },
+    {
+      "gse195460_id": "Control2",
+      "gse131882_id": "GSM3823940_control.s2",
+      "overlap": 4142,
+      "retained_discovery_barcodes": 4171,
+      "proportion_discovery_matched": 0.9930472308798849,
+      "next_highest_overlap": 37
+    },
+    {
+      "gse195460_id": "Control3",
+      "gse131882_id": "GSM3823941_control.s3",
+      "overlap": 6159,
+      "retained_discovery_barcodes": 6200,
+      "proportion_discovery_matched": 0.9933870967741936,
+      "next_highest_overlap": 40
+    },
+    {
+      "gse195460_id": "DN1",
+      "gse131882_id": "GSM3823942_diabetes.s1",
+      "overlap": 3657,
+      "retained_discovery_barcodes": 3677,
+      "proportion_discovery_matched": 0.9945607832472124,
+      "next_highest_overlap": 53
+    },
+    {
+      "gse195460_id": "DN2",
+      "gse131882_id": "GSM3823943_diabetes.s2",
+      "overlap": 3875,
+      "retained_discovery_barcodes": 4080,
+      "proportion_discovery_matched": 0.9497549019607843,
+      "next_highest_overlap": 34
+    },
+    {
+      "gse195460_id": "DN3",
+      "gse131882_id": "GSM3823944_diabetes.s3",
+      "overlap": 2506,
+      "retained_discovery_barcodes": 2518,
+      "proportion_discovery_matched": 0.9952343129467831,
+      "next_highest_overlap": 37
+    }
+  ],
+  "all_pairwise_intersection_counts": {
+    "Control1": {
+      "h5": "GSE195460_Control1_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 7069,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 3591,
+        "GSM3823940_control.s2": 32,
+        "GSM3823941_control.s3": 53,
+        "GSM3823942_diabetes.s1": 38,
+        "GSM3823943_diabetes.s2": 37,
+        "GSM3823944_diabetes.s3": 16
+      }
+    },
+    "Control2": {
+      "h5": "GSE195460_Control2_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 4362,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 19,
+        "GSM3823940_control.s2": 4142,
+        "GSM3823941_control.s3": 37,
+        "GSM3823942_diabetes.s1": 21,
+        "GSM3823943_diabetes.s2": 23,
+        "GSM3823944_diabetes.s3": 14
+      }
+    },
+    "Control3": {
+      "h5": "GSE195460_Control3_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 6763,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 31,
+        "GSM3823940_control.s2": 38,
+        "GSM3823941_control.s3": 6159,
+        "GSM3823942_diabetes.s1": 37,
+        "GSM3823943_diabetes.s2": 40,
+        "GSM3823944_diabetes.s3": 20
+      }
+    },
+    "Control4": {
+      "h5": "GSE195460_Control4_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 4784,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 20,
+        "GSM3823940_control.s2": 30,
+        "GSM3823941_control.s3": 40,
+        "GSM3823942_diabetes.s1": 22,
+        "GSM3823943_diabetes.s2": 25,
+        "GSM3823944_diabetes.s3": 13
+      }
+    },
+    "Control5": {
+      "h5": "GSE195460_Control5_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 4990,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 27,
+        "GSM3823940_control.s2": 35,
+        "GSM3823941_control.s3": 38,
+        "GSM3823942_diabetes.s1": 29,
+        "GSM3823943_diabetes.s2": 27,
+        "GSM3823944_diabetes.s3": 24
+      }
+    },
+    "DN1": {
+      "h5": "GSE195460_DN1_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 5508,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 29,
+        "GSM3823940_control.s2": 35,
+        "GSM3823941_control.s3": 53,
+        "GSM3823942_diabetes.s1": 3657,
+        "GSM3823943_diabetes.s2": 35,
+        "GSM3823944_diabetes.s3": 18
+      }
+    },
+    "DN2": {
+      "h5": "GSE195460_DN2_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 3933,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 20,
+        "GSM3823940_control.s2": 22,
+        "GSM3823941_control.s3": 34,
+        "GSM3823942_diabetes.s1": 23,
+        "GSM3823943_diabetes.s2": 3875,
+        "GSM3823944_diabetes.s3": 13
+      }
+    },
+    "DN3": {
+      "h5": "GSE195460_DN3_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 3817,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 13,
+        "GSM3823940_control.s2": 21,
+        "GSM3823941_control.s3": 37,
+        "GSM3823942_diabetes.s1": 15,
+        "GSM3823943_diabetes.s2": 22,
+        "GSM3823944_diabetes.s3": 2506
+      }
+    },
+    "Control6": {
+      "h5": "GSM5837792_Control6_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 14617,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 0,
+        "GSM3823940_control.s2": 1,
+        "GSM3823941_control.s3": 2,
+        "GSM3823942_diabetes.s1": 0,
+        "GSM3823943_diabetes.s2": 2,
+        "GSM3823944_diabetes.s3": 3
+      }
+    },
+    "DN4": {
+      "h5": "GSM5837797_DN4_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 6611,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 27,
+        "GSM3823940_control.s2": 34,
+        "GSM3823941_control.s3": 61,
+        "GSM3823942_diabetes.s1": 33,
+        "GSM3823943_diabetes.s2": 39,
+        "GSM3823944_diabetes.s3": 16
+      }
+    },
+    "DN5": {
+      "h5": "GSM5837799_DN5_filtered_feature_bc_matrix.h5",
+      "total_unique_h5_barcodes": 5786,
+      "overlap_by_discovery_sample": {
+        "GSM3823939_control.s1": 31,
+        "GSM3823940_control.s2": 25,
+        "GSM3823941_control.s3": 47,
+        "GSM3823942_diabetes.s1": 23,
+        "GSM3823943_diabetes.s2": 24,
+        "GSM3823944_diabetes.s3": 21
+      }
+    }
+  },
+  "nonshared_samples": [
+    {
+      "sample_id": "Control4",
+      "condition": "Control",
+      "pt_nuclei": 2081,
+      "injured_pt_nuclei": 121,
+      "injured_fraction_percent": 5.814512253724171
+    },
+    {
+      "sample_id": "Control5",
+      "condition": "Control",
+      "pt_nuclei": 3115,
+      "injured_pt_nuclei": 158,
+      "injured_fraction_percent": 5.07223113964687
+    },
+    {
+      "sample_id": "Control6",
+      "condition": "Control",
+      "pt_nuclei": 10452,
+      "injured_pt_nuclei": 1084,
+      "injured_fraction_percent": 10.371220818982014
+    },
+    {
+      "sample_id": "DN4",
+      "condition": "DKD",
+      "pt_nuclei": 3564,
+      "injured_pt_nuclei": 591,
+      "injured_fraction_percent": 16.58249158249158
+    },
+    {
+      "sample_id": "DN5",
+      "condition": "DKD",
+      "pt_nuclei": 1740,
+      "injured_pt_nuclei": 381,
+      "injured_fraction_percent": 21.896551724137932
+    }
+  ],
+  "nonshared_comparison": {
+    "unit": "one injured PT fraction per RNA sample",
+    "control_median_percent": 5.814512253724171,
+    "dkd_median_percent": 19.239521653314757,
+    "mann_whitney_U_for_DKD": 6,
+    "double_sided_exact_P": 0.2,
+    "number_of_label_assignments": 10,
+    "status": "post hoc sensitivity analysis excluding the six documented reused libraries, conducted during the manuscript revision. TF and LINCS results still use the full series."
+  }
+}

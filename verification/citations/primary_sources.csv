@@ -1,0 +1,10 @@
+﻿topic,source,what_was_checked
+GSE131882,https://pmc.ncbi.nlm.nih.gov/articles/PMC6765272/,IRB protocol for nephrectomy specimens
+GSE195460,https://doi.org/10.1038/s41467-022-32972-z,"IRB, consent and sample source"
+KPMP,https://doi.org/10.1038/s41586-023-05769-3,KPMP cohort ethics and data access
+GSE96804,https://doi.org/10.2337/db17-0755,Jinling approval 2013KLY-013-01 and consent
+GSE30528 and GSE30529,https://doi.org/10.2337/db10-1181,protocol 2002-202
+GSE104954,https://pmc.ncbi.nlm.nih.gov/articles/PMC6045442/,ERCB local ethics approvals and consent
+Nephroseq provider,https://support.nephroseq.org/articles/146856-how-do-i-cite-nephroseq-in-my-manuscript,institution and recommended citation
+Nephroseq provider,https://nephroseq.org/content/registration/Nephroseq_EULA.pdf,published academic-use terms
+Crossref,https://api.crossref.org/works,bibliographic metadata for all 31 DOI records
